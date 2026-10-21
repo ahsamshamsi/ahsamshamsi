@@ -1,5 +1,5 @@
 # Mohammad Ahsam Shamsi 
-**Commercial Finance & Data Architect | ACCA Finalist | BS FinTech**
+**Commercial Finance & Data Architect | ACCA Affiliate | BS FinTech**
 
 ---
 
@@ -27,7 +27,7 @@ I take messy, fragmented operational variables and convert them into strict, mat
 ---
 
 ### 📜 CREDENTIALS & COMPLIANCE
-*   **ACCA Finalist** (Strategic Professional Options: AFM & APM)
+*   **ACCA Affiliate** (Strategic Professional Options: AFM & APM)
 *   **ICAP CAF Qualified**
 *   **BS FinTech Candidate** (6th Semester)
 *   **Certifications:** MS Power BI Data Analyst (NAVTTC) | CSRD, ESRS & GHG Protocol (Position Green) | Net Zero 101 & Sustainable Finance (UN).
