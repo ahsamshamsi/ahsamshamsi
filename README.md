@@ -11,7 +11,7 @@ I take messy, fragmented operational variables and convert them into strict, mat
 ---
 
 ### ⚙️ FLAGSHIP ARCHITECTURE: PlantIQ
-**Industrial CapEx & Costing Dashboard (In Development – Oct 2026)**
+**Industrial CapEx & Costing Dashboard (In Development)**
 
 *   **V1 Architecture:** Architecting a Python-based ETL pipeline to extract and cleanse synthetic SAP FI/CO General Ledger and simulated Operational Technology (OT) telemetry data, modeling the bridge between physical operations and the financial ledger.
 *   **V1 Deployment:** Deploying Microsoft Power BI to automate Price-Volume-Mix (PVM) standard costing variance calculations, with Power Query and DAX-driven working capital and CapEx variance flags.
@@ -30,4 +30,4 @@ I take messy, fragmented operational variables and convert them into strict, mat
 *   **ACCA Affiliate** (Strategic Professional Options: AFM & APM)
 *   **ICAP CAF Qualified**
 *   **BS FinTech Candidate** (6th Semester)
-*   **Certifications:** MS Power BI Data Analyst (NAVTTC) | CSRD, ESRS & GHG Protocol (Position Green) | Net Zero 101 & Sustainable Finance (UN).
+*   **Certifications:** MS Power BI Data Analyst (NAVTTC) | CSRD, ESRS & GHG Protocol (Position Green) | Net Zero 101 & Sustainable Finance (UN) | ESG Risks and Opportunities (University of Pennsylvania)
